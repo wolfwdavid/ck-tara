@@ -1,0 +1,15 @@
+{
+	"slug": "tara",
+	"name": "Tara",
+	"version": "1.0.0",
+	"blurb": "A folder of 32 untitled video clips, stored in Drive.",
+	"repo": "wolfwdavid/ck-tara",
+	"live": "https://wolfwdavid.github.io/ck-tara/",
+	"data": {
+		"kind": "collection",
+		"notes": 0,
+		"images": 0,
+		"documents": 0,
+		"media": 32
+	}
+}
